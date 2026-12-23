@@ -1,4 +1,5 @@
 [tools]
+1password = "latest"
 gh = "latest"
 "github:fcying/omp-telegram" = "latest"
 oh-my-pi = "latest"
