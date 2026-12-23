@@ -26,6 +26,42 @@
       "variants": []
     },
     {
+      "path": "home/.config/containers/systemd/qq-client-config.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/qq-client-data.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/qq-gateway-data.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/sakurako-data.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/sakurako.container",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/snowluma.container",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/omp-telegram/config.toml",
       "autosave": true,
       "encrypt": false,
@@ -45,6 +81,12 @@
     },
     {
       "path": "home/.config/systemd/user/omp-telegram.service",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.local/bin/refresh-sakurako-env",
       "autosave": true,
       "encrypt": false,
       "variants": []
