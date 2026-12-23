@@ -26,12 +26,6 @@
       "variants": []
     },
     {
-      "path": "home/.omp/agent/AGENTS.md",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.omp/agent/config.yml",
       "autosave": true,
       "encrypt": false,
