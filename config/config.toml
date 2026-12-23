@@ -8,4 +8,5 @@ builtin = "history-watch"
 "~/.bash_profile" = { mode = "track" }
 "~/.bashrc" = { mode = "track" }
 "~/.config/mise/config.toml" = { mode = "track" }
+"~/.omp/agent/AGENTS.md" = { mode = "track" }
 "~/.omp/agent/config.yml" = { mode = "track" }
