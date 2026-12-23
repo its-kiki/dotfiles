@@ -1,0 +1,19 @@
+[telegram]
+token = "${OMP_TELEGRAM_BOT_TOKEN}"
+allowed_users = [793708595]
+allowed_chats = [793708595]
+progress_mode = "summary"
+
+[omp]
+binary = "/home/fedora/.local/share/mise/installs/oh-my-pi/latest/omp"
+
+[omp.environment]
+mode = "denylist"
+deny = ["OMP_TELEGRAM_BOT_TOKEN", "OP_SERVICE_ACCOUNT_TOKEN"]
+
+[storage]
+data_dir = "/home/fedora/.local/share/omp-telegram"
+workspace_root = "/home/fedora/kiki"
+
+[logging]
+level = "info"

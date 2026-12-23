@@ -26,6 +26,30 @@
       "variants": []
     },
     {
+      "path": "home/.config/omp-telegram/config.toml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/omp-telegram/op.env",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/omp-telegram/run.sh",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/systemd/user/omp-telegram.service",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.omp/agent/AGENTS.md",
       "autosave": true,
       "encrypt": false,
@@ -41,6 +65,9 @@
   "exclude": [],
   "recipients": [],
   "permissions": {
+    "home/.config/omp-telegram/config.toml": 384,
+    "home/.config/omp-telegram/op.env": 384,
+    "home/.config/omp-telegram/run.sh": 448,
     "home/.omp/agent": 448,
     "home/.omp/agent/config.yml": 384
   }

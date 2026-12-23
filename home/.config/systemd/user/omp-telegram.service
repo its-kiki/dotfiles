@@ -1,0 +1,13 @@
+[Unit]
+Description=OMP Telegram Bridge
+After=network-online.target
+
+[Service]
+Type=simple
+Environment="PATH=%h/.local/share/mise/shims:%h/.local/share/mise/installs/oh-my-pi/latest:%h/.local/bin:%h/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=%h/.config/omp-telegram/run.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
