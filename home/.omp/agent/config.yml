@@ -1,0 +1,12 @@
+modelRoles:
+  default: opencode-go/deepseek-v4.1-flash
+update:
+  auto: false
+setupVersion: 3
+edit:
+  modelVariants:
+    deepseek: hashline
+memory:
+  backend: local
+autolearn:
+  enabled: true
