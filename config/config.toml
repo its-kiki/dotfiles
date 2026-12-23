@@ -1,4 +1,5 @@
 [tools]
+gh = "latest"
 oh-my-pi = "latest"
 [bootstrap.services.mise-history]
 builtin = "history-watch"
