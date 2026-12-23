@@ -1,7 +1,7 @@
 [telegram]
 token = "${OMP_TELEGRAM_BOT_TOKEN}"
 allowed_users = [793708595]
-allowed_chats = [793708595]
+allowed_chats = [793708595, -1005745849604]
 progress_mode = "summary"
 
 [omp]
