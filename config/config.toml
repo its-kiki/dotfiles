@@ -1,5 +1,6 @@
 [tools]
 gh = "latest"
+"github:fcying/omp-telegram" = "latest"
 oh-my-pi = "latest"
 [bootstrap.services.mise-history]
 builtin = "history-watch"
