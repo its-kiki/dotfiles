@@ -1,0 +1,15 @@
+#!/usr/bin/bash
+set -euo pipefail
+umask 077
+
+OP_BIN="/home/fedora/.local/share/mise/shims/op"
+TOKEN_FILE="/home/fedora/.config/op/chino"
+ENV_ID="sjez4vsvwj66jsscp5ckfa2fva"
+OUT="${XDG_RUNTIME_DIR:-/run/user/1000}/omp-qq-bot-1password.env"
+TMP="${OUT}.tmp.$$"
+trap 'rm -f "$TMP"' EXIT
+
+OP_TOKEN=$(tr -d '\r\n' < "$TOKEN_FILE")
+OP_SERVICE_ACCOUNT_TOKEN="$OP_TOKEN" "$OP_BIN" environment secret list "$ENV_ID" --format=dotenv --reveal > "$TMP"
+chmod 600 "$TMP"
+mv -f "$TMP" "$OUT"

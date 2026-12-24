@@ -26,6 +26,48 @@
       "variants": []
     },
     {
+      "path": "home/.config/containers/systemd/omp-qq-agent-home.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/omp-qq-agent.container",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/omp-qq-bot-data.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/omp-qq-bot.container",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/omp-qq-bridge.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/omp-qq-inbox.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/containers/systemd/omp-qq-workspaces.volume",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/containers/systemd/qq-client-config.volume",
       "autosave": true,
       "encrypt": false,
@@ -62,6 +104,24 @@
       "variants": []
     },
     {
+      "path": "home/.config/omp-qq-bot/PERSONALITY.md",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/omp-qq-bot/agent.env",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/omp-qq-bot/bot.env",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/omp-telegram/config.toml",
       "autosave": true,
       "encrypt": false,
@@ -81,6 +141,18 @@
     },
     {
       "path": "home/.config/systemd/user/omp-telegram.service",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.local/bin/refresh-omp-qq-agent-env",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.local/bin/refresh-omp-qq-bot-env",
       "autosave": true,
       "encrypt": false,
       "variants": []

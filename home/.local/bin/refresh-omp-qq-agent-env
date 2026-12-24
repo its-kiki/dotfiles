@@ -1,0 +1,19 @@
+#!/usr/bin/bash
+set -euo pipefail
+umask 077
+
+OP_BIN="/home/fedora/.local/share/mise/shims/op"
+TOKEN_FILE="/home/fedora/.config/op/kiki"
+REF="op://KiKi/utm564nojs4mel6wtrle7q2lcu/credential"
+OUT="${XDG_RUNTIME_DIR:-/run/user/1000}/omp-qq-agent-1password.env"
+TMP="${OUT}.tmp.$$"
+trap 'rm -f "$TMP"' EXIT
+
+OP_TOKEN=$(tr -d '\r\n' < "$TOKEN_FILE")
+KEY="$(OP_SERVICE_ACCOUNT_TOKEN="$OP_TOKEN" "$OP_BIN" read "$REF")"
+case "$KEY" in
+  ""|*$'\n'*|*$'\r'*) echo "Invalid OpenCode Go credential format" >&2; exit 1 ;;
+esac
+printf 'OPENCODE_API_KEY=%s\n' "$KEY" > "$TMP"
+chmod 600 "$TMP"
+mv -f "$TMP" "$OUT"
