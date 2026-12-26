@@ -25,6 +25,7 @@ builtin = "history-watch"
 "~/.local/bin/refresh-sakurako-env" = { mode = "track" }
 "~/.omp/agent/AGENTS.md" = { mode = "track" }
 "~/.omp/agent/config.yml" = { mode = "track" }
+"~/system" = { mode = "track" }
 
 [settings.history]
 allow_secret_values = ["op://KiKi/gh6yn3pkil7oxgp53ypuwyxs5u/credential"]

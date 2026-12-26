@@ -1,0 +1,18 @@
+[Unit]
+Description=Allow SSH only via the Tailscale interface (nftables)
+Documentation=man:nft(8)
+Wants=network-pre.target
+Before=network-pre.target
+After=local-fs.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStartPre=-/usr/sbin/nft delete table inet ssh_tailscale_only
+ExecStart=/usr/sbin/nft -f /etc/nftables.d/ssh-tailscale-only.nft
+ExecReload=-/usr/sbin/nft delete table inet ssh_tailscale_only
+ExecReload=/usr/sbin/nft -f /etc/nftables.d/ssh-tailscale-only.nft
+ExecStop=-/usr/sbin/nft delete table inet ssh_tailscale_only
+
+[Install]
+WantedBy=multi-user.target

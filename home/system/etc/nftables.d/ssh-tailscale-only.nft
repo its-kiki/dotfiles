@@ -1,0 +1,13 @@
+# Allow SSH only on loopback or the Tailscale interface.
+# Public IPv4/IPv6 SSH access and Tailscale's own SSH (RunSSH=false) are separate:
+# this filters the system sshd, it does not enable Tailscale SSH.
+table inet ssh_tailscale_only {
+	chain input {
+		type filter hook input priority filter; policy accept;
+
+		iifname "lo" accept
+		iifname "tailscale0" tcp dport 22 counter accept
+
+		tcp dport 22 counter drop
+	}
+}
