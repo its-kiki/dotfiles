@@ -1,0 +1,34 @@
+[Unit]
+Description=omp-qq-bot QQ bridge bot
+After=network-online.target omp-qq-agent.service
+Wants=network-online.target omp-qq-agent.service
+
+[Container]
+Image=localhost/omp-qq-bot:latest
+ContainerName=omp-qq-bot
+Pull=never
+ReadOnly=true
+DropCapability=ALL
+NoNewPrivileges=true
+PidsLimit=128
+Memory=512m
+PodmanArgs=--cpus=1.0
+Tmpfs=/tmp:rw,nosuid,nodev,size=256m
+Environment=OMP_SPAWNER_SOCKET=/run/omp-bridge/spawner.sock
+Environment=DATA_DIR=/data
+Environment=INBOUND_DIR=/srv/inbox
+Environment=WORKSPACE_ROOT=/srv/workspaces
+Environment=WORKSPACE_ALLOW_ANY_PATH=false
+EnvironmentFile=/home/fedora/.config/omp-qq-bot/bot.env
+EnvironmentFile=/run/user/1000/omp-qq-bot-1password.env
+Volume=omp-qq-bot-data.volume:/data
+Volume=omp-qq-workspaces.volume:/srv/workspaces
+Volume=omp-qq-inbox.volume:/srv/inbox
+Volume=omp-qq-bridge.volume:/run/omp-bridge
+
+[Service]
+Restart=always
+ExecStartPre=/home/fedora/.local/bin/refresh-omp-qq-bot-env
+
+[Install]
+WantedBy=default.target
