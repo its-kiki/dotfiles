@@ -31,6 +31,7 @@ builtin = "history-watch"
 "~/.config/omp-telegram/op.env" = { mode = "track" }
 "~/.config/omp-telegram/run.sh" = { mode = "track" }
 "~/.config/systemd/user/omp-telegram.service" = { mode = "track" }
+"~/.gitconfig" = { mode = "track" }
 "~/.local/bin/refresh-omp-qq-agent-env" = { mode = "track" }
 "~/.local/bin/refresh-omp-qq-bot-env" = { mode = "track" }
 "~/.local/bin/refresh-sakurako-env" = { mode = "track" }

@@ -146,6 +146,12 @@
       "variants": []
     },
     {
+      "path": "home/.gitconfig",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.local/bin/refresh-omp-qq-agent-env",
       "autosave": true,
       "encrypt": false,

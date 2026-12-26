@@ -1,0 +1,9 @@
+[credential "https://github.com"]
+	helper = 
+	helper = !/home/fedora/.local/share/mise/installs/gh/latest/.mise-bins/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/home/fedora/.local/share/mise/installs/gh/latest/.mise-bins/gh auth git-credential
+[user]
+	name = KiKi
+	email = 271562162+its-kiki@users.noreply.github.com
