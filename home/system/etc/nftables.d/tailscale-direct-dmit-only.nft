@@ -1,0 +1,13 @@
+# Allow Tailscale direct UDP only with the DMIT host (69.63.202.103 / 2605:52c0:1:1356:be24:11ff:feb3:4c3a).
+# Other peers must use the DMIT peer relay instead of direct paths.
+table inet tailscale_direct_dmit_only {
+	chain input {
+		type filter hook input priority filter; policy accept;
+
+		iifname "lo" accept
+		iifname "tailscale0" accept
+		iifname "enp0s6" ip saddr 69.63.202.103 udp dport 41641 counter accept
+		iifname "enp0s6" ip6 saddr 2605:52c0:1:1356:be24:11ff:feb3:4c3a udp dport 41641 counter accept
+		iifname "enp0s6" udp dport 41641 counter drop
+	}
+}
