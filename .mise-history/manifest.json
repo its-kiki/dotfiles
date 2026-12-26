@@ -29,7 +29,17 @@
       "path": "home/.config/containers/systemd",
       "autosave": true,
       "encrypt": false,
-      "variants": []
+      "variants": [],
+      "exclude": [
+        "*.tmp",
+        "*.swp",
+        "*.swo",
+        "*.bak",
+        "*~",
+        "*.log",
+        ".env",
+        "*.env"
+      ]
     },
     {
       "path": "home/.config/omp-qq-bot/PERSONALITY.md",

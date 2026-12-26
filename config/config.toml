@@ -10,7 +10,7 @@ builtin = "history-watch"
 "~/.bash_logout" = { mode = "track" }
 "~/.bash_profile" = { mode = "track" }
 "~/.bashrc" = { mode = "track" }
-"~/.config/containers/systemd" = { mode = "track" }
+"~/.config/containers/systemd" = { mode = "track", exclude = ["*.tmp", "*.swp", "*.swo", "*.bak", "*~", "*.log", ".env", "*.env"] }
 "~/.config/mise/config.toml" = { mode = "track" }
 "~/.config/omp-qq-bot/PERSONALITY.md" = { mode = "track" }
 "~/.config/omp-qq-bot/agent.env" = { mode = "track" }
